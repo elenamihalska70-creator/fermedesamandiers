@@ -1,0 +1,401 @@
+/* ============================ */
+/*     PAGE PRODUITS (GRID)     */
+/* ============================ */
+body {
+  background-color: #f9faf6; /* Olive-inspired background */
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  color: #1F2937;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.produit, .card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.produit img, .card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.filters {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.filters button {
+  background-color: #6C8C55;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.filters button:hover {
+  background-color: #5a7548;
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: #f9faf6; /* Olive-inspired */
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.hero-section h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.hero-section p {
+  font-size: 1rem;
+  color: #4B5563;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Welcome Section */
+.welcome {
+  background-color: #ffffff;
+  padding: 4rem 1rem;
+}
+
+.welcome-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.welcome-text {
+  flex: 1 1 55%;
+}
+
+.welcome-text h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.welcome-text p {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.welcome-image {
+  flex: 1 1 40%;
+  min-width: 280px;
+}
+
+.welcome-image img {
+  width: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+/* À propos Section */
+.a-propos {
+  padding: 4rem 1rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.a-propos-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.image-ferme {
+  flex: 1 1 45%;
+}
+
+.image-ferme img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 0.5rem;
+  display: block;
+  margin: 0 auto;
+}
+
+.texte-sandrine {
+  flex: 1 1 50%;
+}
+
+.texte-sandrine h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.texte-sandrine p {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+/* Nos valeurs */
+.valeurs {
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.valeurs h2 {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  color: #1f2937;
+}
+
+.valeurs-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.valeur {
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  width: 250px;
+  flex: 1 1 calc(25% - 2rem);
+  box-sizing: border-box;
+  min-width: 220px;
+}
+
+.valeur h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.valeur p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Fonctionnement */
+.fonctionnement {
+  background-color: #f9fafb;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.fonctionnement h2 {
+  font-size: 1.6rem;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+.etapes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem auto;
+}
+
+.etape {
+  flex: 1 1 calc(22% - 1rem);
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  max-width: 280px;
+  box-sizing: border-box;
+}
+
+.etape h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.etape p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+.cta {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.cta .btn {
+  background-color: #1f2937;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.cta .btn:hover {
+  background-color: #374151;
+}
+
+/* Olive theme */
+.olive-border {
+  border: 1px solid #6C8C55;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: white;
+}
+
+.btn-olive {
+  background-color: #6C8C55;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-olive:hover {
+  background-color: #5a7548;
+}
+
+.section-light {
+  background-color: #ffffff;
+}
+
+.section-tint {
+  background-color: #f0f4eb;
+}
+
+/* Footer */
+footer {
+  background-color: #1f2937;
+  color: white;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.footer-col {
+  flex: 1 1 300px;
+}
+
+.footer-col a {
+  color: #d1d5db;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.footer-container::before {
+  content: "";
+  position: absolute;
+  height: 60%;
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.footer-left {
+  text-align: right;
+}
+
+.footer-right {
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-col {
+    text-align: center;
+  }
+
+  .footer-container::before {
+    display: none;
+  }
+
+  .etape {
+    flex: 1 1 calc(50% - 2rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .etape {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .valeur {
+    flex: 1 1 calc(50% - 2rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .valeur {
+    flex: 1 1 100%;
+  }
+}

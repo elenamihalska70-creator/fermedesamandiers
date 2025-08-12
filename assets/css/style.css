@@ -20,20 +20,51 @@ h1, h2, h3, h4 {
   padding: 2rem 0;
 }
 
-.produit, .card {
-  background-color: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 1rem;
+.produit {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+  padding: 1.5rem 1rem;
   text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.produit:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.08);
 }
 
 .produit img, .card img {
+  width: 100%;
   max-width: 100%;
+  max-height: 180px;
   height: auto;
-  border-radius: 6px;
+  object-fit: cover;
+  border-radius: 0.5rem;
   margin-bottom: 1rem;
 }
+
+.section-produits-intro {
+  background-color: #f9faf6; /* оливковый фон */
+  padding: 4rem 1rem 2rem;
+  text-align: center;
+}
+
+.section-produits-intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.section-produits-intro p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+
 
 .filters {
   text-align: center;
@@ -44,8 +75,8 @@ h1, h2, h3, h4 {
   background-color: #6C8C55;
   color: white;
   border: none;
-  padding: 0.6rem 1.2rem;
-  margin: 0 0.5rem;
+  padding: 0.8rem 1.5rem;
+  margin: 0.4rem 0.6srem;
   border-radius: 8px;
   cursor: pointer;
   font-size: 1rem;
@@ -306,11 +337,13 @@ h1, h2, h3, h4 {
 }
 
 /* Footer */
+/* Footer */
 footer {
   background-color: #1f2937;
   color: white;
   padding: 2rem 1rem;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
+  line-height: 1.7; /* немного увеличим общую читаемость */
 }
 
 .footer-container {
@@ -325,6 +358,32 @@ footer {
 
 .footer-col {
   flex: 1 1 300px;
+  line-height: 1.8; /* увеличение межстрочного расстояния */
+}
+
+.footer-col h4,
+.footer-col strong {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+/* Левый столбец: выравнивание и визуальный акцент */
+.footer-left {
+  text-align: right;
+}
+
+.footer-left strong {
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Правый столбец: немного сдвинем вниз */
+.footer-right {
+  text-align: left;
+  margin-top: 1.5rem; /* опускаем на пол строки */
 }
 
 .footer-col a {
@@ -354,13 +413,7 @@ footer {
   transform: translateX(-50%);
 }
 
-.footer-left {
-  text-align: right;
-}
-
-.footer-right {
-  text-align: left;
-}
+/* Медиа-запросы (без изменений, оставьте как есть) */
 
 @media (max-width: 768px) {
   .footer-container {
@@ -397,5 +450,46 @@ footer {
 @media (max-width: 576px) {
   .valeur {
     flex: 1 1 100%;
+  }
+}
+.section-tint {
+  background-color: #f9faf6;
+}
+
+.filters .btn-olive {
+  background-color: #6C8C55;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  margin: 0 0.3rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.filters .btn-olive:hover {
+  background-color: #5a7548;
+}
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .produit {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
   }
 }
